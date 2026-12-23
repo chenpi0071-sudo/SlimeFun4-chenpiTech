@@ -10,6 +10,7 @@
 ·LengShangTech（冷殇科技）
 ·FinalTECH-Changed（乱序技艺）
 ·Supreme（至尊研究院）
+喵~这是一个rsc附属喵~
 
 对于我来说前期也是偏向与重量级轮椅
 我觉得在不作弊的情况下比较难做到毕业
